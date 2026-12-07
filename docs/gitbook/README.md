@@ -22,6 +22,7 @@ A full moon can turn an infected player into a wolf. Build lunar experience, joi
 | Rally my clan or recruit wolves | [Clans and Packs](gameplay/clans-and-packs.md) |
 | Track a target and place a salt ward | [Hunting and Wards](gameplay/hunting-and-wards.md) |
 | Set permissions or add an integration | [Permissions](permissions.md) and [Integrations](integrations.md) |
+| Run werewolves and vampires on the same server | [Playing with BeastVampires](integrations.md#playing-with-beastvampires) |
 | Diagnose an item, transformation, or startup issue | [Troubleshooting](troubleshooting/common-issues.md) |
 
 This wiki describes the 0.1.0 development build. Paper 1.20 and Paper 26.3 are the verified runtime endpoints.

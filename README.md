@@ -8,6 +8,7 @@ A werewolf survival and roleplay plugin for Minecraft, with lunar transformation
 
 - [Read the wiki](docs/gitbook/README.md)
 - [Install the plugin](docs/gitbook/getting-started/first-install.md)
+- [Play alongside BeastVampires](docs/gitbook/integrations.md#playing-with-beastvampires)
 - [Download the item resource packs](https://github.com/MrAxeTv/BeastWereWolfs/releases/tag/packs-0.1.0-r1)
 - [Marketplace descriptions](marketplace/README.md)
 

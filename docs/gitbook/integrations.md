@@ -10,7 +10,18 @@ description: "Understand the roles of BeastRPGArmory, BeastVampires, Vault, plac
 
 **BeastRPGArmory** owns the custom slots when installed. Its two ring slots accept genuine werewolf rings that pass the player's eligibility check. The standalone fallback uses the designated native inventory positions and offhand. [Rings and Gear](gameplay/rings-and-gear.md)
 
-**BeastVampires** provides vampire status for the Blood Trail Compass and Salt wards. The integration guards conflicts between vampire and werewolf progression. Wait for both plugins to report ready before testing it. [BeastVampires](https://github.com/MrAxeTv/BeastVampires)
+## Playing with BeastVampires
+
+BeastVampires is optional. When both plugins are installed, wait for them to report ready before testing the combined gameplay.
+
+| Interaction | What happens |
+| --- | --- |
+| Werewolf infection and wolf form | Established vampires cannot contract lycanthropy or shift into wolf form. Players in vampire Transition are also blocked by default. This Transition rule is controlled by `Infection.DisallowVampireTransition` in BeastWereWolfs. |
+| Vampire Transition and turning | A player carrying the werewolf curse, including an infection before their first shift, cannot begin or complete vampire Transition or turn directly into a vampire. |
+| Blood Trail Compass | Human hunters can track eligible vampires in the same world. Vampire tracking defaults to nighttime. |
+| Warding Salt | An active ward blocks vampires from entering the marked space. Owners and authorized operators can remove it to restore passage. |
+
+If a transformation is refused just after joining, wait for both profiles to load and try again. [Hunting and ward instructions](gameplay/hunting-and-wards.md) · [BeastVampires guide to playing with BeastWereWolfs](https://github.com/MrAxeTv/BeastVampires/blob/main/docs/gitbook/gameplay/beastwerewolfs.md)
 
 ## Optional server features
 
