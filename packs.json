@@ -1,0 +1,42 @@
+{
+    "schemaVersion":  1,
+    "release":  "packs-0.1.0-r1",
+    "pluginVersion":  "0.1.0-SNAPSHOT",
+    "description":  "Moonforged Relics. Nine original item designs, including animated tracker compasses.",
+    "distribution":  "Choose the complete ZIP matching the Minecraft Java client. Enable it from Resource Packs or serve the matching direct URL and SHA-1 through the server pack setup.",
+    "assets":  [
+                   {
+                       "type":  "complete-pack",
+                       "filename":  "BeastWereWolfs-Java-1.20.zip",
+                       "bytes":  71952,
+                       "sha256":  "000549539f9a842d23840e35ad039bbcec12a51627a0580e7c1ce21237da6e9b",
+                       "sha1":  "90b862808b8c50d1d0eac1618851ea8cdc651cd5",
+                       "clientVersions":  [
+                                              "1.20"
+                                          ],
+                       "downloadUrl":  "https://github.com/MrAxeTv/BeastWereWolfs/releases/download/packs-0.1.0-r1/BeastWereWolfs-Java-1.20.zip"
+                   },
+                   {
+                       "type":  "complete-pack",
+                       "filename":  "BeastWereWolfs-Java-1.21.4.zip",
+                       "bytes":  70377,
+                       "sha256":  "eea1a078f1b2f9a7e9ba9091ab59cc9bb48584f915202933236f7f0a166322a4",
+                       "sha1":  "5d71f129ecc1a89eae8a4c9ab3ca8faebf5c5e1e",
+                       "clientVersions":  [
+                                              "1.21.4"
+                                          ],
+                       "downloadUrl":  "https://github.com/MrAxeTv/BeastWereWolfs/releases/download/packs-0.1.0-r1/BeastWereWolfs-Java-1.21.4.zip"
+                   },
+                   {
+                       "type":  "complete-pack",
+                       "filename":  "BeastWereWolfs-Java-26.3.zip",
+                       "bytes":  70231,
+                       "sha256":  "dacfa7fd4c1a15eef97979866331d7f17e3c3ae2caede551a00b03a85d57bb49",
+                       "sha1":  "e95fbc11c1a295844e106e20912a59666c8b390f",
+                       "clientVersions":  [
+                                              "26.3"
+                                          ],
+                       "downloadUrl":  "https://github.com/MrAxeTv/BeastWereWolfs/releases/download/packs-0.1.0-r1/BeastWereWolfs-Java-26.3.zip"
+                   }
+               ]
+}

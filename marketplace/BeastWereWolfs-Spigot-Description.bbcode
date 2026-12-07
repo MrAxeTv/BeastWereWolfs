@@ -1,0 +1,94 @@
+[CENTER][IMG]https://raw.githubusercontent.com/MrAxeTv/BeastWereWolfs/main/docs/gitbook/assets/images/beastwerewolfs-moonstone.png[/IMG]
+
+[SIZE=6][B][COLOR=rgb(180, 161, 255)]BeastWereWolfs[/COLOR][/B][/SIZE]
+[SIZE=4][B]Lunar Transformations, Clans & Supernatural Hunting[/B][/SIZE]
+[SIZE=3][COLOR=rgb(195, 190, 209)]Development Preview · Minecraft Java[/COLOR][/SIZE]
+
+Shelter from the full moon until you can control the change. Grow into a clan's alpha, rally your pack, or stay human and hunt with silver gear, tracking compasses, and wards.
+
+[URL='https://github.com/MrAxeTv/BeastWereWolfs/blob/main/docs/gitbook/README.md'][B]Read the Wiki[/B][/URL]  •  [URL='https://github.com/MrAxeTv/BeastWereWolfs/releases'][B]Download Resource Packs[/B][/URL]
+[/CENTER]
+
+[SIZE=5][B][COLOR=rgb(180, 161, 255)]The Curse and the Moon[/COLOR][/B][/SIZE]
+
+Wild wolf bites, attacks from transformed werewolves, and the Lunar Tincture can spread lycanthropy according to your server's rules. Infection, established lycanthropy, and the active wolf form are distinct. By default, an exposed cursed player shifts at night under a full moon and returns to human form at dawn. A roof shelters the player, and a fresh infection waits past its first night.
+
+[LIST]
+[*]Set infection chances, lunar timing, shelter requirements, and enabled worlds.
+[*]Track the phase and the next full moon with [B]/ww moon[/B]. Each world has its own lunar cycle.
+[*]Earn maturity from eligible full moons to unlock scent tracking, contagious intent, gear retention, and voluntary changes.
+[*]Configure manual transformation duration and cooldown, or change the curse's trigger to every night.
+[*]Use a Dawn Remedy to lift the curse. Server owners can also enable cure on death or after a configurable period of offline inactivity.
+[/LIST]
+
+[SIZE=5][B][COLOR=rgb(124, 201, 202)]Clans, Alpha Leadership & Wolf Form[/COLOR][/B][/SIZE]
+
+[LIST]
+[*][B]Thornstride[/B] favors speed and jumping, [B]Emberhide[/B] favors regeneration, and [B]Duskrend[/B] favors strength. Rename the clans or adjust their effects.
+[*]Check clan membership and scores, establish a clan home, and accept a timed rally call from your alpha. Leadership and clan homes persist across restarts.
+[*]Growl, howl, and recruit nearby untamed wolves to follow and defend you during your current wolf form. An optional pounce adds a short leap.
+[*]Set claw damage, armor and tool restrictions, diet, kill healing, and optional wolf or alpha health bonuses. Choose whether gear is moved to inventory or dropped when a player shifts.
+[*]Configure wolf aliases, wolf speech, clan chat, and a hunt sidebar. Custom clan and alpha skins are optional on Paper.
+[/LIST]
+
+[SIZE=5][B][COLOR=rgb(241, 196, 128)]Moon Rings & BeastRPGArmory[/COLOR][/B][/SIZE]
+
+[LIST]
+[*][B]Moon Anchor[/B] starts with 8 charges and can resist a forced full-moon transformation for an established werewolf.
+[*][B]Moonstride Ring[/B] starts with 4 charges and lets an eligible werewolf attempt a voluntary shift before reaching the usual maturity requirement.
+[*]With BeastRPGArmory installed, equip either ring in one of its two ring slots. The charge count belongs to the equipped item. Unequipping it removes its effect.
+[*]Without Armory, the default fallback checks two configured inventory positions and then the offhand. Right-click a held ring or shift-left-click one in the personal inventory to equip it. If all allowed positions are full, the first is swapped.
+[/LIST]
+
+[SIZE=5][B][COLOR=rgb(241, 196, 128)]Hunting Gear & Countermeasures[/COLOR][/B][/SIZE]
+
+Humans can hunt transformed targets or use separate Moon Trail and Blood Trail compasses for werewolves and vampires. An eligible werewolf can remember a nearby player's scent and follow a private particle trail.
+
+[LIST]
+[*]Craft the [B]Silvershard Blade[/B] and silver armor to counter wolf form. Washed hunter armor can be purified in a furnace, with Cold Ash as a possible failed result.
+[*]Throw [B]Wolfsbane Mist[/B] to poison a werewolf and suppress or interrupt transformation according to the configured chance.
+[*]Place [B]Warding Salt[/B] to block BeastVampires players from entering the marked cell until expiry. The owner can sneak and right-click the marked face with an empty hand to remove it.
+[*]Earn hunting scores and trophies. A Vault economy provider enables bounty contributions and payouts. Sign shops can be enabled with a default price and per-item overrides.
+[*]Read the [B]Hunter's Field Notes[/B] in game for guidance on the active rules.
+[/LIST]
+
+[SIZE=5][B][COLOR=rgb(124, 201, 202)]Requirements & Compatibility[/COLOR][/B][/SIZE]
+
+[LIST]
+[*][B]Required[/B] [URL='https://modrinth.com/plugin/beastlib']BeastLib[/URL] 1.6.32 or newer. [URL='https://www.spigotmc.org/resources/beastlib.108586/']SpigotMC mirror[/URL].
+[*][B]Server baseline[/B] Minecraft Java 1.20. Gameplay was tested on Paper 1.20 with BeastLib 1.6.32 and the shared equipment hook on Paper 26.3 with BeastLib 1.7.5. Use the Java runtime required by your server.
+[*][B]Optional[/B] BeastRPGArmory for ring slots, BeastVampires for species rules, and PlaceholderAPI for state, clan, maturity, alpha, and bounty values. Vault, WorldGuard, GriefPrevention, PvPManager, and SkinsRestorer integrations depend on your setup. Stage optional integrations before opening them to players.
+[*][B]Storage[/B] SQLite by default. MySQL is configurable and remains unverified on a live deployment.
+[*][B]Messages[/B] English, German, and French bundles. The selected language falls back to English for untranslated messages. Item names and lore are separately editable.
+[/LIST]
+
+[SIZE=5][B][COLOR=rgb(180, 161, 255)]Optional Resource Pack[/COLOR][/B][/SIZE]
+
+The Moonforged Relics pack adds nine custom designs, including both rings, both animated tracking compass needles, a silver sword, salt, and the inventory trophy. Choose the [URL='https://github.com/MrAxeTv/BeastWereWolfs/releases']release archive for your Java client[/URL]. Separate packs are provided for 1.20, 1.21.4, and 26.3. Custom item mechanics work with their configured vanilla materials if players skip the pack.
+
+[SIZE=5][B][COLOR=rgb(124, 201, 202)]Installation & First Test[/COLOR][/B][/SIZE]
+
+[LIST=1]
+[*]Install BeastLib and place the BeastWereWolfs JAR in the server's [B]plugins[/B] folder.
+[*]Start the server to generate [B]config.yml[/B], [B]items.yml[/B], [B]ItemLanguage.yml[/B], the selected language file, and the default SQLite database.
+[*]Use the following commands in an enabled survival world. Test moon protection with an established werewolf, a charged equipped ring, and exposure to an eligible full moon.
+[/LIST]
+
+[CODE]
+/ww help
+/ww moon
+/bww help
+/bww turn <player>
+/bww give <player> moon_anchor
+/bww give <player> moonstride_ring
+[/CODE]
+
+[B]Player commands[/B] [B]/ww status[/B], [B]/ww transform[/B], [B]/ww revert[/B], [B]/ww clan[/B], [B]/ww howl[/B], [B]/ww hunt[/B], and [B]/ww top[/B].
+
+[B]Permissions[/B] [B]beastwerewolfs.use[/B] controls the player command root, [B]beastwerewolfs.ring[/B] controls ring use, and [B]beastwerewolfs.admin[/B] controls the admin root. The wiki lists the other nodes.
+
+[SIZE=5][B][COLOR=rgb(180, 161, 255)]Documentation & Support[/COLOR][/B][/SIZE]
+
+See the wiki for configuration, item recipes, optional hooks, and command usage. This preview is an original implementation. Legacy lore-item import and pack membership across reconnects are still open. Include your Minecraft server version, BeastLib version, plugin build, and the affected world or equipment setup when reporting an issue.
+
+[CENTER][URL='https://github.com/MrAxeTv/BeastWereWolfs/blob/main/docs/gitbook/README.md'][B]BeastWereWolfs Wiki[/B][/URL]  •  [URL='https://discord.com/invite/a2pdAsPS7G'][B]Beast Community Discord[/B][/URL][/CENTER]
